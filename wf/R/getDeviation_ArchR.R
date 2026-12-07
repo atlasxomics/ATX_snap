@@ -51,7 +51,9 @@ getDeviation_ArchR <- function(
   new_col_names <- unlist(lapply(new_col_names, function(x) gsub(".*#","", x)))
   new_col_names <- unlist(lapply(new_col_names, function(x) gsub("-.*","", x)))
   colnames(gene_score) <- new_col_names
-  gene_score <- log2(gene_score + 1)
+  # MotifMatrix values are chromVAR deviation z-scores, which are signed.
+  # Do not log-transform them: log2(z + 1) is NaN for z < -1, and those
+  # NaNs were later written out as structural zeros (missing entries).
     
 
   message("")
