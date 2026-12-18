@@ -176,3 +176,179 @@ def compare_motif_objects(
     df.attrs["motifs_only_old"] = list(old.var_names.difference(new.var_names))
     df.attrs["motifs_only_new"] = list(new.var_names.difference(old.var_names))
     return df
+
+
+def _hole_fraction_by_sample(
+    old: anndata.AnnData, groups: np.ndarray
+) -> pd.DataFrame:
+    stored = _stored_mask(old.X)
+    return pd.DataFrame(
+        {g: 1 - stored[groups == g].mean(axis=0) for g in pd.unique(groups)},
+        index=old.var_names,
+    )
+
+
+def select_plot_motifs(
+    old: anndata.AnnData,
+    groups: np.ndarray,
+    requested: Optional[List[str]] = None,
+    n_affected: int = 4,
+) -> List[str]:
+    """Requested motifs that exist, else the n most affected motifs (worst
+    single-sample hole fraction) plus the least affected one as a control."""
+    if requested:
+        found = [m for m in requested if m in old.var_names]
+        missing = [m for m in requested if m not in old.var_names]
+        if missing:
+            logging.warning(f"Motifs not found for plotting: {missing}")
+        if found:
+            return found
+    worst = _hole_fraction_by_sample(old, groups).max(axis=1)
+    worst = worst.sort_values(ascending=False)
+    chosen = list(worst.index[:n_affected])
+    control = worst.index[-1]
+    if control not in chosen:
+        chosen.append(control)
+    return chosen
+
+
+def plot_motif_comparison(
+    old: anndata.AnnData,
+    new: anndata.AnnData,
+    out_dir: Path,
+    sample_key: Optional[str],
+    cluster_key: Optional[str],
+    motifs: Optional[List[str]] = None,
+    n_affected: int = 4,
+    flip_y: bool = False,
+    spatial_key: str = "spatial",
+    point_size: float = 4.0,
+) -> List[Path]:
+    """Spatial maps and per-cluster violins of motif values before and after
+    the fix. Previous values are drawn as every dense consumer reads them:
+    missing entries become 0.0."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.backends.backend_pdf import PdfPages
+    from matplotlib.colors import TwoSlopeNorm
+
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cells = new.obs_names.intersection(old.obs_names)
+    old_s = old[cells]
+    new_s = new[cells]
+
+    if sample_key and sample_key in new_s.obs.columns:
+        groups = new_s.obs[sample_key].astype(str).to_numpy()
+    else:
+        groups = np.array(["all"] * len(cells))
+    samples = list(pd.unique(groups))
+    clusters = (
+        new_s.obs[cluster_key].astype(str).to_numpy()
+        if cluster_key and cluster_key in new_s.obs.columns
+        else np.array(["all"] * len(cells))
+    )
+    cluster_order = sorted(
+        pd.unique(clusters),
+        key=lambda c: (len(c), c),
+    )
+
+    plot_motifs = [
+        m for m in select_plot_motifs(old_s, groups, motifs, n_affected)
+        if m in new_s.var_names
+    ]
+    holes = _hole_fraction_by_sample(old_s[:, plot_motifs], groups)
+    coords = np.asarray(new_s.obsm[spatial_key], dtype=float)[:, :2].copy()
+    if flip_y:
+        coords[:, 1] *= -1
+
+    def column(adata, motif):
+        x = adata[:, motif].X
+        return _dense(x).ravel()
+
+    def norm_for(values):
+        finite = values[np.isfinite(values)]
+        if finite.size == 0:
+            return None
+        lo, hi = np.percentile(finite, [1, 99])
+        lo, hi = min(lo, -1e-6), max(hi, 1e-6)
+        return TwoSlopeNorm(vmin=lo, vcenter=0.0, vmax=hi)
+
+    written = []
+    pdf_path = out_dir / "motif_fix_comparison.pdf"
+    with PdfPages(pdf_path) as pdf:
+        for motif in plot_motifs:
+            old_v = column(old_s, motif)          # holes read as 0.0
+            new_v = column(new_s, motif)
+            safe = "".join(c if c.isalnum() or c in "-_." else "_" for c in motif)
+
+            # Spatial: rows = samples, cols = before / after
+            fig, axes = plt.subplots(
+                len(samples), 2, figsize=(10, 5.4 * len(samples)),
+                squeeze=False,
+            )
+            n_old, n_new = norm_for(old_v), norm_for(new_v)
+            for r, s in enumerate(samples):
+                sel = groups == s
+                for c, (vals, nrm, label) in enumerate([
+                    (old_v, n_old, "Before fix: log2(z+1), missing read as 0"),
+                    (new_v, n_new, "After fix: chromVAR z-score"),
+                ]):
+                    ax = axes[r, c]
+                    sc = ax.scatter(
+                        coords[sel, 0], coords[sel, 1], c=vals[sel],
+                        cmap="RdBu_r", norm=nrm, s=point_size,
+                        marker="s", linewidths=0,
+                    )
+                    ax.set_aspect("equal")
+                    ax.set_xticks([])
+                    ax.set_yticks([])
+                    title = f"{s}\n{label}"
+                    if c == 0:
+                        title += f"\n{100 * holes.loc[motif, s]:.1f}% missing"
+                    ax.set_title(title, fontsize=9)
+                    fig.colorbar(sc, ax=ax, shrink=0.7)
+            fig.suptitle(f"{motif}: spatial motif deviation", fontsize=12)
+            fig.tight_layout()
+            png = out_dir / f"motif_fix_spatial_{safe}.png"
+            fig.savefig(png, dpi=150)
+            pdf.savefig(fig)
+            plt.close(fig)
+            written.append(png)
+
+            # Violins by cluster, before vs after
+            fig, axes = plt.subplots(
+                2, 1, figsize=(max(8, 0.6 * len(cluster_order) + 3), 8),
+                squeeze=False,
+            )
+            for r, (vals, label) in enumerate([
+                (old_v, "Before fix: log2(z+1), missing read as 0"),
+                (new_v, "After fix: chromVAR z-score"),
+            ]):
+                ax = axes[r, 0]
+                data, pos = [], []
+                for i, cl in enumerate(cluster_order):
+                    v = vals[(clusters == cl) & np.isfinite(vals)]
+                    if v.size > 1:
+                        data.append(v)
+                        pos.append(i)
+                if data:
+                    ax.violinplot(data, positions=pos, showmedians=True,
+                                  widths=0.8)
+                ax.axhline(0, color="grey", lw=0.6, ls="--")
+                ax.set_xticks(range(len(cluster_order)))
+                ax.set_xticklabels(cluster_order, rotation=90)
+                ax.set_title(label, fontsize=10)
+                ax.set_ylabel("value")
+            fig.suptitle(f"{motif}: values by cluster (all samples)",
+                         fontsize=12)
+            fig.tight_layout()
+            png = out_dir / f"motif_fix_violin_{safe}.png"
+            fig.savefig(png, dpi=150)
+            pdf.savefig(fig)
+            plt.close(fig)
+            written.append(png)
+
+    written.append(pdf_path)
+    return written
