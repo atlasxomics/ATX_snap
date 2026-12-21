@@ -61,11 +61,36 @@ archr_names <- vapply(old_features, function(f) {
   hit
 }, character(1))
 
-# Impute weights: reuse the ones saved with the project, which are the ones
-# the original run used for the motif matrix.
+# Reuse saved weights, repairing paths after the project has been downloaded.
 impute_weights <- getImputeWeights(proj)
-if (is.null(impute_weights)) {
-  message("No saved impute weights; recomputing with Spectral dims.")
+missing_weights <- character()
+if (!is.null(impute_weights)) {
+  project_files <- list.files(archrproj_path, recursive = TRUE, full.names = TRUE)
+  for (i in seq_along(impute_weights$Weights)) {
+    weight <- impute_weights$Weights[[i]]
+    # In-memory weight matrices do not need path repair.
+    if (!is.character(weight)) next
+    if (length(weight) != 1L || is.na(weight)) {
+      stop("Invalid saved imputation weight path at index ", i)
+    }
+    if (file.exists(weight)) next
+    candidates <- project_files[basename(project_files) == basename(weight)]
+    if (length(candidates) > 1L) {
+      stop("Ambiguous relocated imputation weight file: ", weight)
+    }
+    if (length(candidates) == 1L) {
+      impute_weights$Weights[[i]] <- normalizePath(candidates)
+      message("Relocated imputation weights: ", candidates)
+    } else {
+      missing_weights <- c(missing_weights, weight)
+    }
+  }
+}
+if (is.null(impute_weights) || length(impute_weights$Weights) == 0L ||
+    length(missing_weights) > 0L) {
+  warning("Saved imputation weight files unavailable; recomputing with Spectral dims. ",
+          "Results may differ from those using the original weights. Missing paths: ",
+          paste(missing_weights, collapse = ", "))
   proj <- addImputeWeights(proj, reducedDims = "Spectral")
   impute_weights <- getImputeWeights(proj)
 }

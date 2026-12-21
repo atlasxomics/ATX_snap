@@ -246,7 +246,7 @@ getDeviation_ArchR <- function(
   
   if(threads > 1){
     
-    o <- mclapply(..., mc.cores = threads, mc.preschedule = preschedule)
+    o <- parallel::mclapply(..., mc.cores = threads, mc.preschedule = preschedule)
     
     errorMsg <- list()
     
