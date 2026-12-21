@@ -70,7 +70,7 @@ COPY renv.lock /root/renv.lock
 RUN mkdir /root/renv
 COPY renv/activate.R /root/renv/activate.R
 WORKDIR /root
-RUN R -e "renv::restore()"
+RUN R -e "renv::install('https://cran.r-project.org/src/contrib/Archive/RSQLite/RSQLite_2.3.4.tar.gz'); stopifnot(requireNamespace('RSQLite', quietly = TRUE)); renv::restore()"
 
 # Install BPCells, seurat-disk
 RUN R -e "remotes::install_github('bnprks/BPCells/r', ref = 'a3096e5', upgrade = 'never')"
