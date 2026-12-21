@@ -383,20 +383,21 @@ if (length(motifs) > 1) {
     imputeWeights = getImputeWeights(proj)
   )
 
-  dev_score[is.na(dev_score)] <- 0
+  # Keep undefined deviations as NA (written as NaN); never coerce them to
+  # 0, which the sparse conversion below would drop as structural zeros.
 }
 
-dev_score2 <- dev_score[!is.infinite(rowSums(dev_score)), ]
+dev_score2 <- dev_score[!is.infinite(rowSums(dev_score, na.rm = TRUE)), ]
 colnames(dev_score2) <- rownames(getCellColData(proj))
 
-# Remove 0 deviations per All samples --
-all_zero <- names(which(rowSums(dev_score2) == 0))
+# Remove motifs with no non-zero deviation in any cell --
+all_zero <- names(which(rowSums(dev_score2 != 0, na.rm = TRUE) == 0))
 dev_score2 <- dev_score2[which(!rownames(dev_score2) %in% c(all_zero)), ]
 
-# Convert to dgCmatrix --
+# Convert to dgCmatrix; NA/NaN entries are stored explicitly, not dropped --
 dev_score3 <- Matrix(as.matrix(dev_score2), sparse = TRUE)
 
-empty_feat_idx_m <- which(rowSums(dev_score3) == 0)
+empty_feat_idx_m <- which(rowSums(dev_score3 != 0, na.rm = TRUE) == 0)
 empty_feat_m <- rownames(dev_score3)[empty_feat_idx_m]
 
 # Create motif seurat objects --
