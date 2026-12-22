@@ -501,7 +501,8 @@ genome_sizes <- list(
   "hg38" = 3.3e+09,
   "mm10" = 3.0e+09,
   "mm39" = 2.7e+09,
-  "rnor6" = 2.9e+09
+  "rnor6" = 2.9e+09,
+  "rn8" = 2.8e+09
 )
 genome_size <- genome_sizes[[genome]]
 if (is.null(genome_size)) {

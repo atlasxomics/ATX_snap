@@ -188,13 +188,15 @@ add_motif_annotations <- function(proj, genome) {
     "mm10" = "cisbp",
     "mm39" = "cisbp",
     "hg38" = "cisbp",
-    "rnor6" = "encode"
+    "rnor6" = "encode",
+    "rn8" = "encode"
   )
   species <- list(
     "mm10" = NULL,
     "mm39" = "Mus musculus",
     "hg38" = NULL,
-    "rnor6" = ArchR::getGenome(ArchRProj = proj)
+    "rnor6" = ArchR::getGenome(ArchRProj = proj),
+    "rn8" = ArchR::getGenome(ArchRProj = proj)
   )
 
   proj <- ArchR::addMotifAnnotations(
@@ -269,7 +271,7 @@ create_archrproject <- function(
   inputs, genome, min_tss, min_frags, tile_size, out_dir,
   include_y_chromosome = FALSE
 ) {
-  #' Create ArrowFiles and ArchRProject; handles mm10, mm39, hg38, rnor6.
+  #' Create ArrowFiles and ArchRProject; handles mm10, mm39, hg38, rnor6, rn8.
   #' Inputs are a named vector mapping run_id to local fragment files path.
 
   if (genome %in% c("mm10", "hg38")) {
@@ -291,10 +293,16 @@ create_archrproject <- function(
     "/root/custom_ArchR_genomes_and_annotations/rn6/rn6_liftoff_mm10NcbiRefSeq_ArchR_annotations.rda"
     )
 
+  } else if (genome == "rn8") {
+
+    load(
+      "/root/custom_ArchR_genomes_and_annotations/rn8/rn8_ensembl116_ArchR_annotations.rda"
+    )
+
   } else {
 
     stop(
-      "Genome not one for 'mm10', 'mm39', 'hg38', 'rnor6'; please supply correct
+      "Genome not one for 'mm10', 'mm39', 'hg38', 'rnor6', 'rn8'; please supply correct
       genome."
     )
   }

@@ -7,6 +7,7 @@ supported_bsgenome_packages <- c(
   "BSgenome.Hsapiens.UCSC.hg38",
   "BSgenome.Mmusculus.UCSC.mm10",
   "BSgenome.Mmusculus.UCSC.mm39",
+  "BSgenome.Rnorvegicus.ATX.rn8",
   "BSgenome.Rnorvegicus.UCSC.rn6"
 )
 
