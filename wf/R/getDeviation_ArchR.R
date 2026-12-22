@@ -34,6 +34,18 @@ getDeviation_ArchR <- function(
   
   .logThis(colorMat, "colorMat-Before-Impute", logFile = logFile)
   
+  # chromVAR leaves z undefined (NaN) or infinite when a motif has no usable
+  # background variation in a cell. Imputation averages across cells, so one
+  # such value would spread to most of the matrix. Treat it as no deviation.
+  non_finite <- !is.finite(colorMat)
+  if(any(non_finite)){
+    message(
+      "Setting ", sum(non_finite), " undefined motif z-scores in ",
+      sum(rowSums(non_finite) > 0), " motifs to 0 before imputation"
+    )
+    colorMat[non_finite] <- 0
+  }
+  
   if(!is.null(imputeWeights)){
     message("Imputing Matrix")
     colorMat <- imputeMatrix(mat = as.matrix(colorMat), imputeWeights = imputeWeights, logFile = logFile)
