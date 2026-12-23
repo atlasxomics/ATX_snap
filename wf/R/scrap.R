@@ -22,8 +22,8 @@ processArchRProjectInChunks <- function(
     2
   )[, 1]
   
-  # Create col for log10 of fragment counts
-  metadata["log10_nFrags"] <- log(metadata$nFrags)
+  # Create col for natural log (ln) of fragment counts
+  metadata["ln_nFrags"] <- log(metadata$nFrags)
   
   # Get all cell names to chunk
   all_cells <- rownames(proj@cellColData)
@@ -195,8 +195,8 @@ processArchRProjectInChunks <- function(
     2
   )[, 1]
   
-  # Create col for log10 of fragment counts
-  metadata["log10_nFrags"] <- log(metadata$nFrags)
+  # Create col for natural log (ln) of fragment counts
+  metadata["ln_nFrags"] <- log(metadata$nFrags)
   
   # Get all cell names to chunk
   all_cells <- rownames(proj@cellColData)

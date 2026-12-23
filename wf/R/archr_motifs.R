@@ -139,8 +139,8 @@ rownames(metadata) <- str_split_fixed(
   2
 )[, 1]
 
-# Create col for log10 of fragment counts
-metadata["log10_nFrags"] <- log(metadata$nFrags)
+# Create col for natural log (ln) of fragment counts
+metadata["ln_nFrags"] <- log(metadata$nFrags)
 
 write_empty_motif_outputs <- function(runs, metadata, output_root) {
   empty_df <- data.frame()
