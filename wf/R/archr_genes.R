@@ -702,8 +702,8 @@ rownames(metadata) <- str_split_fixed(
   2
 )[, 1]
 
-# Create col for log10 of fragment counts
-metadata["log10_nFrags"] <- log(metadata$nFrags)
+# Create col for natural log (ln) of fragment counts
+metadata["ln_nFrags"] <- log(metadata$nFrags)
 
 chunk_root <- tempfile(pattern = "gene_score_chunks_", tmpdir = "/root")
 run_chunk_dirs <- write_gene_score_chunks(

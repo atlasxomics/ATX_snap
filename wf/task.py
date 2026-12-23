@@ -1238,15 +1238,15 @@ def motifs_task(
         bindings=PlotsArtifactBindings(
             plot_templates=[
                 PlotsArtifactTemplate(
-                    template_id="1519",
+                    template_id="1750",
                     widgets=[
                         Widget(
-                            transform_id="489849",
+                            transform_id="502107",
                             key="data_path",
                             value=results_dir.remote_path
                         ),
                         Widget(
-                            transform_id="489844",
+                            transform_id="502110",
                             key="coverages_genome",
                             value=genome
                         )
