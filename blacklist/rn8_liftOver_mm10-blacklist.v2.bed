@@ -1,0 +1,1023 @@
+chr1	2060468	2286133	High Signal Region
+chr1	3465025	3524516	High Signal Region
+chr1	4658771	4672283	High Signal Region
+chr1	7569622	7607553	Low Mappability
+chr1	9609054	9611060	High Signal Region
+chr1	10845826	10858460	Low Mappability
+chr1	11264003	11295751	High Signal Region
+chr1	11801564	11850454	High Signal Region
+chr1	17058003	17059319	High Signal Region
+chr1	17902650	17929958	High Signal Region
+chr1	18081894	18083749	High Signal Region
+chr1	18181196	18198393	High Signal Region
+chr1	22100267	22109651	Low Mappability
+chr1	26520288	26545263	High Signal Region
+chr1	28894558	28907651	High Signal Region
+chr1	42461251	42490610	Low Mappability
+chr1	43513499	43515300	High Signal Region
+chr1	43976268	43984367	Low Mappability
+chr1	46376437	46378486	High Signal Region
+chr1	48852026	48865747	High Signal Region
+chr1	49899434	49902547	High Signal Region
+chr1	55453252	55569945	High Signal Region
+chr1	57815189	57878608	High Signal Region
+chr1	77604294	77697236	High Signal Region
+chr1	78285544	78309746	High Signal Region
+chr1	79591548	80477632	High Signal Region
+chr1	82831468	82836857	High Signal Region
+chr1	86983332	86989604	High Signal Region
+chr1	87004664	87016291	High Signal Region
+chr1	87807384	87808914	High Signal Region
+chr1	88796754	88801254	High Signal Region
+chr1	91240560	91242679	High Signal Region
+chr1	91488160	91503064	High Signal Region
+chr1	92169270	92186815	High Signal Region
+chr1	95645425	95706448	High Signal Region
+chr1	95851785	95883343	High Signal Region
+chr1	96725983	96727909	High Signal Region
+chr1	104365452	104368139	High Signal Region
+chr1	113799689	113847248	High Signal Region
+chr1	114820040	114850185	High Signal Region
+chr1	116053923	116063747	High Signal Region
+chr1	119788587	120231647	High Signal Region
+chr1	126932335	126933749	High Signal Region
+chr1	132114133	132127482	High Signal Region
+chr1	132865940	132870825	High Signal Region
+chr1	135424868	135454189	High Signal Region
+chr1	135828083	135860948	High Signal Region
+chr1	144085800	144106802	Low Mappability
+chr1	144165605	144191811	High Signal Region
+chr1	146166293	146167705	High Signal Region
+chr1	148308276	148313984	High Signal Region
+chr1	150109650	150111468	High Signal Region
+chr1	156750397	156760531	High Signal Region
+chr1	157298893	157321436	High Signal Region
+chr1	158592998	158609061	High Signal Region
+chr1	167987445	168003154	High Signal Region
+chr1	170563128	170577540	High Signal Region
+chr1	180112308	180128948	High Signal Region
+chr1	192186935	192204132	High Signal Region
+chr1	194828776	194830739	High Signal Region
+chr1	199245142	199246645	High Signal Region
+chr1	202857498	202860058	High Signal Region
+chr1	213318857	213330695	High Signal Region
+chr1	215566882	215662832	High Signal Region
+chr1	217026226	217030919	Low Mappability
+chr1	217299260	217323332	High Signal Region
+chr1	220305777	220316003	High Signal Region
+chr1	225996407	226021643	High Signal Region
+chr1	226976811	226977591	High Signal Region
+chr1	228144041	228159514	High Signal Region
+chr1	230351521	230352716	High Signal Region
+chr1	230775178	230785117	High Signal Region
+chr1	240111950	240113948	Low Mappability
+chr1	240784290	240793094	High Signal Region
+chr1	241062656	241078399	Low Mappability
+chr1	243844202	243865165	High Signal Region
+chr1	247016765	247052024	High Signal Region
+chr1	250189355	250239060	Low Mappability
+chr1	252980274	252999547	Low Mappability
+chr1	253815996	253902488	Low Mappability
+chr1	254451556	254463925	High Signal Region
+chr1	257344442	257354069	High Signal Region
+chr1	259196505	259198189	High Signal Region
+chr1	261987319	262006691	Low Mappability
+chr1	262793030	262804001	High Signal Region
+chr1	263933404	263977046	High Signal Region
+chr1	265286013	265292132	Low Mappability
+chr1	267586485	267588377	High Signal Region
+chr1	268362817	268379442	High Signal Region
+chr1	270034263	270050264	High Signal Region
+chr2	5704655	5719791	High Signal Region
+chr2	7881889	7914345	High Signal Region
+chr2	15307357	15313710	High Signal Region
+chr2	15612430	15638431	High Signal Region
+chr2	26895070	26917228	High Signal Region
+chr2	30231181	30246900	High Signal Region
+chr2	32874083	32889818	High Signal Region
+chr2	41062429	41082602	Low Mappability
+chr2	43920509	43928430	High Signal Region
+chr2	44054485	44073347	High Signal Region
+chr2	45932108	45959775	High Signal Region
+chr2	46572606	46575351	High Signal Region
+chr2	49240992	49243339	Low Mappability
+chr2	49685970	49686981	High Signal Region
+chr2	53560348	53815288	Low Mappability
+chr2	54266480	54288979	High Signal Region
+chr2	54495824	54502631	High Signal Region
+chr2	56835518	56837496	High Signal Region
+chr2	56923400	56942925	Low Mappability
+chr2	57181305	57182832	High Signal Region
+chr2	57353890	57368216	High Signal Region
+chr2	59408842	59428841	Low Mappability
+chr2	59642348	59646995	High Signal Region
+chr2	60669608	60721937	High Signal Region
+chr2	61283619	61290811	Low Mappability
+chr2	61447444	61485283	High Signal Region
+chr2	61510365	61524161	Low Mappability
+chr2	62668517	62682894	High Signal Region
+chr2	63640534	63641936	High Signal Region
+chr2	65316449	65337053	Low Mappability
+chr2	65800090	65817001	High Signal Region
+chr2	66523671	66543928	High Signal Region
+chr2	67436500	67441859	High Signal Region
+chr2	68185005	68196492	Low Mappability
+chr2	68371197	68393892	High Signal Region
+chr2	68864986	68875342	High Signal Region
+chr2	70600789	70613605	Low Mappability
+chr2	72235382	72257233	High Signal Region
+chr2	72889286	72890819	High Signal Region
+chr2	73231389	73276201	High Signal Region
+chr2	76065258	76074320	High Signal Region
+chr2	76891047	76922945	High Signal Region
+chr2	76990879	77007231	Low Mappability
+chr2	77442085	77446977	High Signal Region
+chr2	79250568	79259268	Low Mappability
+chr2	79711587	79738054	High Signal Region
+chr2	81965328	81990126	High Signal Region
+chr2	82808002	82814589	High Signal Region
+chr2	88319489	88333505	High Signal Region
+chr2	89151846	89247870	High Signal Region
+chr2	90895493	90921560	Low Mappability
+chr2	91442492	91454459	High Signal Region
+chr2	93218794	93225109	High Signal Region
+chr2	93710477	93724881	High Signal Region
+chr2	94822694	94840477	High Signal Region
+chr2	95522242	95538062	High Signal Region
+chr2	99957169	99999015	High Signal Region
+chr2	101133616	101165015	High Signal Region
+chr2	106298192	106326472	High Signal Region
+chr2	107315211	107430009	High Signal Region
+chr2	107618218	107677415	High Signal Region
+chr2	107744078	107772609	High Signal Region
+chr2	110005792	110044138	High Signal Region
+chr2	110873117	110887223	High Signal Region
+chr2	111129395	111145173	High Signal Region
+chr2	111517918	111526138	High Signal Region
+chr2	112129748	112137900	Low Mappability
+chr2	113372176	113384344	High Signal Region
+chr2	115844195	115877632	High Signal Region
+chr2	116305971	116326366	High Signal Region
+chr2	118545048	118580588	High Signal Region
+chr2	127705544	127741231	High Signal Region
+chr2	128196788	128253223	High Signal Region
+chr2	129352295	129363044	High Signal Region
+chr2	134472049	134493999	High Signal Region
+chr2	137430068	137436926	Low Mappability
+chr2	137947359	137967227	High Signal Region
+chr2	141202299	141218607	Low Mappability
+chr2	142832854	142864477	High Signal Region
+chr2	143675973	143713470	High Signal Region
+chr2	144430898	144466432	Low Mappability
+chr2	145892945	145947632	High Signal Region
+chr2	146174992	146176648	High Signal Region
+chr2	147550755	147567167	High Signal Region
+chr2	150117036	150126497	High Signal Region
+chr2	153584482	153599817	High Signal Region
+chr2	158135625	158206378	High Signal Region
+chr2	161987706	161997422	High Signal Region
+chr2	170129526	170169504	Low Mappability
+chr2	170255510	170270430	Low Mappability
+chr2	172954252	172970731	Low Mappability
+chr2	175165828	175168077	High Signal Region
+chr2	175808164	175821411	High Signal Region
+chr2	181489069	181504284	High Signal Region
+chr2	181653869	181661803	Low Mappability
+chr2	184994724	185002646	Low Mappability
+chr2	185179791	185202726	High Signal Region
+chr2	186290275	186306289	High Signal Region
+chr2	186446950	186544301	High Signal Region
+chr2	186693065	186707522	Low Mappability
+chr2	186727419	186745152	High Signal Region
+chr2	187074877	187093628	High Signal Region
+chr2	188696977	188864467	Low Mappability
+chr2	188994843	189034773	High Signal Region
+chr2	190035896	190037036	High Signal Region
+chr2	190558928	190560892	High Signal Region
+chr2	193644246	193660994	High Signal Region
+chr2	196320841	196515141	High Signal Region
+chr2	199625868	199638255	High Signal Region
+chr2	202041441	202068752	Low Mappability
+chr2	202929572	202937995	High Signal Region
+chr2	203230274	203252255	High Signal Region
+chr2	205025823	205041477	Low Mappability
+chr2	207454401	207493186	Low Mappability
+chr2	207984729	208014694	High Signal Region
+chr2	211580967	211596045	High Signal Region
+chr2	213077643	213114970	High Signal Region
+chr2	213626806	213628076	High Signal Region
+chr2	219367319	219373265	High Signal Region
+chr2	220105041	220106967	High Signal Region
+chr2	225131708	225142120	Low Mappability
+chr2	229402278	229408240	High Signal Region
+chr2	230627235	230659200	High Signal Region
+chr2	233565715	233569534	High Signal Region
+chr2	236632079	236644760	High Signal Region
+chr2	237644558	237660881	High Signal Region
+chr2	239319003	239326231	High Signal Region
+chr2	240592529	240594407	High Signal Region
+chr2	243224757	243241757	High Signal Region
+chr2	244276322	244277944	High Signal Region
+chr2	244675769	244690390	High Signal Region
+chr2	248007204	248033820	High Signal Region
+chr2	249348339	249367778	High Signal Region
+chr2	249681201	249699704	High Signal Region
+chr2	250437390	250485867	High Signal Region
+chr2	251535215	251575968	High Signal Region
+chr3	29556346	29569597	Low Mappability
+chr3	30341461	30345527	High Signal Region
+chr3	31901486	31930723	High Signal Region
+chr3	33889313	33910162	Low Mappability
+chr3	36074526	36171925	Low Mappability
+chr3	37635699	37637588	High Signal Region
+chr3	38583058	38611589	Low Mappability
+chr3	38808556	38826034	High Signal Region
+chr3	39257575	39271997	Low Mappability
+chr3	39760493	39766890	Low Mappability
+chr3	41129536	41131013	High Signal Region
+chr3	41516088	41529648	Low Mappability
+chr3	43370871	43454608	High Signal Region
+chr3	44435021	44582218	High Signal Region
+chr3	45180612	45204341	High Signal Region
+chr3	45479410	45485067	Low Mappability
+chr3	46344773	46346338	High Signal Region
+chr3	46656179	46685037	High Signal Region
+chr3	50838895	50840318	High Signal Region
+chr3	52261155	52371521	High Signal Region
+chr3	56600762	56604822	High Signal Region
+chr3	57599008	57619506	High Signal Region
+chr3	57686712	57693837	High Signal Region
+chr3	59681409	59704916	High Signal Region
+chr3	60072945	60088225	High Signal Region
+chr3	60215334	60290591	High Signal Region
+chr3	60813161	60825399	Low Mappability
+chr3	61785230	61818558	High Signal Region
+chr3	62397912	62418982	High Signal Region
+chr3	63194222	63220653	High Signal Region
+chr3	63599599	63630241	High Signal Region
+chr3	63821891	63836230	High Signal Region
+chr3	67046254	67059615	High Signal Region
+chr3	68421708	68442949	High Signal Region
+chr3	68499584	68524280	High Signal Region
+chr3	76096100	76103436	High Signal Region
+chr3	76270466	76280630	Low Mappability
+chr3	79176073	79177710	High Signal Region
+chr3	79682685	79706480	Low Mappability
+chr3	83655766	83672810	High Signal Region
+chr3	85561691	85583618	Low Mappability
+chr3	86341269	86398215	High Signal Region
+chr3	88139913	88159480	High Signal Region
+chr3	88314179	88327044	High Signal Region
+chr3	88354628	88365412	High Signal Region
+chr3	88560070	88582658	High Signal Region
+chr3	88805064	88806396	High Signal Region
+chr3	88916750	89037788	High Signal Region
+chr3	89382645	89397226	High Signal Region
+chr3	91352447	91367935	High Signal Region
+chr3	96815343	96880161	High Signal Region
+chr3	96818385	96884637	High Signal Region
+chr3	98520268	98521970	High Signal Region
+chr3	98598070	98599674	High Signal Region
+chr3	100255140	100276440	High Signal Region
+chr3	101281531	101310357	High Signal Region
+chr3	101492162	101514463	Low Mappability
+chr3	101628248	101713927	High Signal Region
+chr3	103024916	103035008	Low Mappability
+chr3	104356360	104445550	High Signal Region
+chr3	106006365	106018581	High Signal Region
+chr3	106665626	106690931	High Signal Region
+chr3	106972230	106987623	High Signal Region
+chr3	108006643	108031559	High Signal Region
+chr3	109627956	109629786	High Signal Region
+chr3	110704448	110716072	High Signal Region
+chr3	111516330	111528499	High Signal Region
+chr3	112146816	112152237	High Signal Region
+chr3	112454236	112472140	Low Mappability
+chr3	112754203	112795979	High Signal Region
+chr3	113495592	113505748	High Signal Region
+chr3	117006788	117017338	High Signal Region
+chr3	117305103	117307042	High Signal Region
+chr3	117775425	117799518	High Signal Region
+chr3	118938036	118949414	High Signal Region
+chr3	119378022	119384121	High Signal Region
+chr3	119781272	119824590	High Signal Region
+chr3	120879983	120893352	High Signal Region
+chr3	121717828	121744814	High Signal Region
+chr3	122320649	122322383	High Signal Region
+chr3	123789956	123845919	High Signal Region
+chr3	128006095	128053049	High Signal Region
+chr3	129358336	129370063	High Signal Region
+chr3	130205732	130208835	High Signal Region
+chr3	132523913	132544523	High Signal Region
+chr3	133331593	133337905	Low Mappability
+chr3	133903195	133937856	High Signal Region
+chr3	135394019	135406470	Low Mappability
+chr3	137189894	137205111	High Signal Region
+chr3	137283489	137292864	Low Mappability
+chr3	139675909	139686290	High Signal Region
+chr3	142286518	142296057	High Signal Region
+chr3	143745256	143746611	High Signal Region
+chr3	144001615	144040445	Low Mappability
+chr3	145823224	145838713	Low Mappability
+chr3	146689089	146731277	High Signal Region
+chr3	151071474	151080399	High Signal Region
+chr3	151535611	151567483	High Signal Region
+chr3	152481586	152486086	Low Mappability
+chr3	152833684	152836236	High Signal Region
+chr3	152860136	152861226	High Signal Region
+chr3	152967287	152983579	Low Mappability
+chr3	154018095	154047612	High Signal Region
+chr3	154881247	154890484	Low Mappability
+chr3	160019783	160036724	Low Mappability
+chr3	160333630	160403626	High Signal Region
+chr3	161157128	161170963	High Signal Region
+chr3	162617795	162633670	Low Mappability
+chr3	164000395	164021856	High Signal Region
+chr3	164202119	164226630	High Signal Region
+chr3	165160359	165183741	Low Mappability
+chr3	166652495	166727341	Low Mappability
+chr3	169695920	169707649	High Signal Region
+chr3	172740104	172746619	High Signal Region
+chr3	174628137	174683917	Low Mappability
+chr3	175010071	175117115	Low Mappability
+chr3	175938949	175986070	Low Mappability
+chr3	176415300	176427996	High Signal Region
+chr3	176548653	176568690	Low Mappability
+chr3	179522575	179526674	High Signal Region
+chr3	181006290	181008081	High Signal Region
+chr3	181104885	181116279	Low Mappability
+chr3	182923751	182926922	High Signal Region
+chr3	185120077	185434002	High Signal Region
+chr3	186247266	186258198	High Signal Region
+chr3	187503937	187563809	Low Mappability
+chr3	188665381	188678100	Low Mappability
+chr4	3407639	3408900	High Signal Region
+chr4	34008914	34011813	High Signal Region
+chr4	34677879	34725561	High Signal Region
+chr4	35515429	35543593	High Signal Region
+chr4	35803373	35817930	High Signal Region
+chr4	37723935	37725542	High Signal Region
+chr4	37927807	37946725	High Signal Region
+chr4	38679052	38693680	High Signal Region
+chr4	39286852	39326980	High Signal Region
+chr4	39645346	39661323	High Signal Region
+chr4	42943152	42969878	High Signal Region
+chr4	49650795	49666682	High Signal Region
+chr4	51614475	51628671	High Signal Region
+chr4	52028814	52042229	High Signal Region
+chr4	55841244	55846845	High Signal Region
+chr4	56700234	56719425	High Signal Region
+chr4	59327740	59330388	High Signal Region
+chr4	61181351	61183169	High Signal Region
+chr4	71950656	71986934	High Signal Region
+chr4	72362552	72390732	High Signal Region
+chr4	72505265	72508594	High Signal Region
+chr4	74483872	74494663	High Signal Region
+chr4	76458307	76482966	High Signal Region
+chr4	78443112	78444452	High Signal Region
+chr4	78459607	78474162	High Signal Region
+chr4	78540125	78596222	High Signal Region
+chr4	79542874	79544451	High Signal Region
+chr4	81440951	81442888	High Signal Region
+chr4	83900508	83916547	Low Mappability
+chr4	85446292	85460322	High Signal Region
+chr4	86770049	86788734	High Signal Region
+chr4	88977684	89032476	High Signal Region
+chr4	89738169	89755826	High Signal Region
+chr4	95311120	95339435	High Signal Region
+chr4	95445178	95477119	High Signal Region
+chr4	95771083	95811997	High Signal Region
+chr4	96689532	96705458	High Signal Region
+chr4	98005416	98024558	Low Mappability
+chr4	108071937	108086366	High Signal Region
+chr4	108774530	108799919	High Signal Region
+chr4	112470721	112499704	Low Mappability
+chr4	114001138	114016415	Low Mappability
+chr4	118696299	118715180	High Signal Region
+chr4	131521737	131537946	High Signal Region
+chr4	135778086	135815878	High Signal Region
+chr4	136697207	136716118	High Signal Region
+chr4	136992248	137037337	High Signal Region
+chr4	137655050	137657338	High Signal Region
+chr4	139780070	139806606	High Signal Region
+chr4	141770930	141780297	High Signal Region
+chr4	142358803	142416219	High Signal Region
+chr4	144093288	144098799	High Signal Region
+chr4	149064081	149066898	High Signal Region
+chr4	149214894	149391673	High Signal Region
+chr4	150977296	150988925	High Signal Region
+chr4	151473737	151516633	High Signal Region
+chr4	154263219	154279879	High Signal Region
+chr4	157512212	157514024	High Signal Region
+chr4	158113751	158152406	High Signal Region
+chr4	158192036	158233234	High Signal Region
+chr4	165907133	165912646	High Signal Region
+chr4	166681222	166717174	High Signal Region
+chr4	173289375	173301557	High Signal Region
+chr4	178170362	178181224	High Signal Region
+chr4	179345485	179357990	High Signal Region
+chr4	180626373	180627611	Low Mappability
+chr5	15264729	15312525	High Signal Region
+chr5	23035695	23041441	High Signal Region
+chr5	36762022	36779079	High Signal Region
+chr5	38475408	38504368	High Signal Region
+chr5	39596185	39601884	High Signal Region
+chr5	50547451	50548699	High Signal Region
+chr5	58058795	58076771	High Signal Region
+chr5	82848956	82874121	High Signal Region
+chr5	86981173	86997577	High Signal Region
+chr5	110566415	110567963	High Signal Region
+chr5	113724970	113731471	High Signal Region
+chr5	119174519	119176349	High Signal Region
+chr5	130575077	130604519	High Signal Region
+chr5	168971276	168972946	High Signal Region
+chr6	18637655	18639612	High Signal Region
+chr6	33493869	33531116	High Signal Region
+chr6	36512575	36532612	High Signal Region
+chr6	45248041	45249766	High Signal Region
+chr6	46315642	46338004	High Signal Region
+chr6	46370431	46371480	Low Mappability
+chr6	46374363	46391287	High Signal Region
+chr6	47057179	47086940	High Signal Region
+chr6	49947643	49976858	High Signal Region
+chr6	51326569	51339153	High Signal Region
+chr6	53296175	53324651	High Signal Region
+chr6	54347101	54353231	Low Mappability
+chr6	55721196	55746420	Low Mappability
+chr6	56178699	56190843	High Signal Region
+chr6	56307796	56315630	High Signal Region
+chr6	56494694	56504086	High Signal Region
+chr6	59115821	59132485	Low Mappability
+chr6	64265300	64272730	High Signal Region
+chr6	64606423	64613583	High Signal Region
+chr6	66147678	66161293	High Signal Region
+chr6	68441213	68444689	High Signal Region
+chr6	72138273	72165047	High Signal Region
+chr6	76130637	76167947	High Signal Region
+chr6	77936680	77964058	High Signal Region
+chr6	81643998	81668130	High Signal Region
+chr6	82032195	82052225	High Signal Region
+chr6	83624535	83635900	High Signal Region
+chr6	85765035	85807231	High Signal Region
+chr6	87447505	87457599	High Signal Region
+chr6	89090068	89109485	High Signal Region
+chr6	89680826	89701573	High Signal Region
+chr6	90075294	90092983	High Signal Region
+chr6	91158255	91159880	High Signal Region
+chr6	91605176	91627759	High Signal Region
+chr6	91668483	91705981	High Signal Region
+chr6	94901210	94917939	Low Mappability
+chr6	99290578	99293848	High Signal Region
+chr6	101825742	101840235	High Signal Region
+chr6	102733377	102832032	High Signal Region
+chr6	104981565	105005681	High Signal Region
+chr6	106276567	106301865	High Signal Region
+chr6	107419616	107470388	Low Mappability
+chr6	113139705	113153672	Low Mappability
+chr6	115900631	115928651	High Signal Region
+chr6	117544525	117595890	High Signal Region
+chr6	117993533	118017349	High Signal Region
+chr6	118300973	118326113	High Signal Region
+chr6	118691932	118716308	High Signal Region
+chr6	119502866	119515380	High Signal Region
+chr6	121937757	121956157	High Signal Region
+chr6	125775626	125817793	High Signal Region
+chr6	127786133	127788324	High Signal Region
+chr6	130109011	130111976	High Signal Region
+chr6	136249459	136273488	High Signal Region
+chr6	137428352	137433829	High Signal Region
+chr6	137655322	137724139	Low Mappability
+chr6	138342250	138399576	High Signal Region
+chr6	141943132	141959602	High Signal Region
+chr6	143848086	143888205	High Signal Region
+chr7	2260656	2266657	High Signal Region
+chr7	6484517	6485914	High Signal Region
+chr7	7170167	7177846	Low Mappability
+chr7	9168411	9197204	High Signal Region
+chr7	9367110	9432260	Low Mappability
+chr7	10241758	10256670	High Signal Region
+chr7	14827807	14856801	High Signal Region
+chr7	21186837	21221431	Low Mappability
+chr7	22053277	22054479	High Signal Region
+chr7	22650104	22656289	High Signal Region
+chr7	22650106	22656147	High Signal Region
+chr7	22650107	22656143	High Signal Region
+chr7	22650107	22656264	High Signal Region
+chr7	22650107	22656297	High Signal Region
+chr7	22667336	22677359	High Signal Region
+chr7	24926081	24943179	Low Mappability
+chr7	28359480	28367565	High Signal Region
+chr7	31059413	31074829	High Signal Region
+chr7	31357224	31359180	High Signal Region
+chr7	32634609	32644680	High Signal Region
+chr7	34547150	34567677	High Signal Region
+chr7	39661450	39662419	High Signal Region
+chr7	41908700	41930993	Low Mappability
+chr7	42035009	42059576	Low Mappability
+chr7	43368341	43413743	High Signal Region
+chr7	43601341	43631978	High Signal Region
+chr7	45047448	45060104	High Signal Region
+chr7	45193973	45210358	Low Mappability
+chr7	47943439	47978043	Low Mappability
+chr7	49980171	50009865	Low Mappability
+chr7	52168891	52170736	High Signal Region
+chr7	55551131	55564182	High Signal Region
+chr7	55682539	55723034	Low Mappability
+chr7	56313757	56321647	Low Mappability
+chr7	58981583	58990239	High Signal Region
+chr7	59190419	59195541	High Signal Region
+chr7	59707589	59729729	High Signal Region
+chr7	62035844	62053969	High Signal Region
+chr7	62399277	62440106	High Signal Region
+chr7	65936215	65947781	High Signal Region
+chr7	66471903	66479688	High Signal Region
+chr7	66944315	66980587	High Signal Region
+chr7	67589725	67596264	Low Mappability
+chr7	68438328	68460598	High Signal Region
+chr7	69773862	69794441	High Signal Region
+chr7	70020848	70049336	Low Mappability
+chr7	70139883	70194130	Low Mappability
+chr7	71518079	71535895	Low Mappability
+chr7	72289006	72297116	Low Mappability
+chr7	72654949	72669341	Low Mappability
+chr7	76261279	76295112	High Signal Region
+chr7	77819133	77834464	High Signal Region
+chr7	78648708	78661992	High Signal Region
+chr7	83637362	83648841	High Signal Region
+chr7	83735566	83796065	High Signal Region
+chr7	85512221	85530536	High Signal Region
+chr7	87179172	87189753	High Signal Region
+chr7	90281977	90329418	High Signal Region
+chr7	91313815	91336577	Low Mappability
+chr7	92870436	92877544	Low Mappability
+chr7	93292759	93312259	Low Mappability
+chr7	94407770	94448130	High Signal Region
+chr7	95373487	95387068	High Signal Region
+chr7	96923965	96934461	Low Mappability
+chr7	97285784	97289079	High Signal Region
+chr7	99397355	99418917	High Signal Region
+chr7	102903219	102929797	High Signal Region
+chr7	104769002	104780467	High Signal Region
+chr7	106886286	106900519	Low Mappability
+chr7	108962948	109100559	High Signal Region
+chr7	109698058	109705668	High Signal Region
+chr7	110167461	110183739	Low Mappability
+chr7	110966601	111049920	High Signal Region
+chr7	111022227	111038757	Low Mappability
+chr7	111363808	111396651	Low Mappability
+chr7	113122136	113206897	Low Mappability
+chr7	113294663	113314374	Low Mappability
+chr7	113665619	113695907	High Signal Region
+chr7	114900591	114928269	High Signal Region
+chr7	115734514	115758895	Low Mappability
+chr7	116204220	116220434	Low Mappability
+chr7	118170470	118180740	Low Mappability
+chr7	118520386	118522325	High Signal Region
+chr7	119272248	119279992	Low Mappability
+chr7	120927212	120929085	High Signal Region
+chr7	121758058	121762571	Low Mappability
+chr7	122930425	122950487	Low Mappability
+chr7	124122420	124132604	Low Mappability
+chr7	125871090	125885491	Low Mappability
+chr7	127103956	127130048	High Signal Region
+chr7	133531282	133595489	Low Mappability
+chr7	136287689	136292096	High Signal Region
+chr7	136734802	136987999	High Signal Region
+chr8	8881191	8947318	Low Mappability
+chr8	12081162	12114881	High Signal Region
+chr8	12800620	12806296	High Signal Region
+chr8	13473051	13495044	Low Mappability
+chr8	13809993	13832969	Low Mappability
+chr8	15176193	15207643	Low Mappability
+chr8	16919328	16938239	High Signal Region
+chr8	18234107	18285883	Low Mappability
+chr8	20256337	20265453	High Signal Region
+chr8	22053589	22076266	High Signal Region
+chr8	22466597	22478394	High Signal Region
+chr8	23605875	23637397	High Signal Region
+chr8	28693503	28734580	High Signal Region
+chr8	28925723	28987341	High Signal Region
+chr8	29550135	29566561	High Signal Region
+chr8	29747702	29754323	High Signal Region
+chr8	30281027	30294404	High Signal Region
+chr8	33886145	33904171	High Signal Region
+chr8	37319102	37355445	Low Mappability
+chr8	38722303	38745533	Low Mappability
+chr8	45247084	45258692	Low Mappability
+chr8	49120851	49158015	Low Mappability
+chr8	53455217	53469475	Low Mappability
+chr8	53540540	53630950	Low Mappability
+chr8	57189292	57191050	High Signal Region
+chr8	62378556	62391695	High Signal Region
+chr8	64415977	64417848	High Signal Region
+chr8	65521429	65523052	High Signal Region
+chr8	65556491	65582046	High Signal Region
+chr8	66708785	66733302	High Signal Region
+chr8	68069302	68080407	High Signal Region
+chr8	68386850	68408309	High Signal Region
+chr8	69895419	69909885	High Signal Region
+chr8	71104641	71106518	High Signal Region
+chr8	72174038	72222728	Low Mappability
+chr8	73635269	73652232	Low Mappability
+chr8	74698596	74723406	High Signal Region
+chr8	75297782	75335316	High Signal Region
+chr8	82577845	82600842	Low Mappability
+chr8	82938481	82952862	High Signal Region
+chr8	87377647	87378705	High Signal Region
+chr8	87930521	87936882	Low Mappability
+chr8	88286097	88310734	Low Mappability
+chr8	91054710	91086081	High Signal Region
+chr8	91690528	91707115	High Signal Region
+chr8	93076416	93081492	High Signal Region
+chr8	93350442	93352403	High Signal Region
+chr8	95732615	95742933	High Signal Region
+chr8	95940311	95950279	High Signal Region
+chr8	96288612	96291166	High Signal Region
+chr8	97420418	97431047	High Signal Region
+chr8	98474642	98665349	High Signal Region
+chr8	98485781	98566426	High Signal Region
+chr8	98739573	98763963	High Signal Region
+chr8	99707150	99790506	High Signal Region
+chr8	100645429	100675777	High Signal Region
+chr8	101045366	101084918	High Signal Region
+chr8	101497109	101521024	High Signal Region
+chr8	102864009	102918619	Low Mappability
+chr8	103082009	103115298	Low Mappability
+chr8	104690918	104727152	High Signal Region
+chr8	104858480	104860244	High Signal Region
+chr8	106327828	106329702	High Signal Region
+chr8	108218225	108233621	Low Mappability
+chr8	109340549	109349287	High Signal Region
+chr8	110568523	110587774	High Signal Region
+chr8	110763507	110787590	Low Mappability
+chr8	112274879	112277878	High Signal Region
+chr8	112419988	112429423	Low Mappability
+chr8	112762051	112767170	High Signal Region
+chr8	112812329	112827288	Low Mappability
+chr8	114580413	114605253	High Signal Region
+chr8	115323433	115325240	High Signal Region
+chr8	118569342	118610533	High Signal Region
+chr8	119129174	119159677	High Signal Region
+chr8	119296099	119305991	High Signal Region
+chr8	121813554	121837701	High Signal Region
+chr8	122102202	122105367	High Signal Region
+chr8	123912922	123914768	High Signal Region
+chr8	126694673	126736802	High Signal Region
+chr8	127253460	127254996	High Signal Region
+chr8	128480448	128499830	Low Mappability
+chr8	128862863	128880868	High Signal Region
+chr8	129609293	129621439	Low Mappability
+chr8	129877558	129941818	Low Mappability
+chr8	130820512	130863879	Low Mappability
+chr8	130924166	130953785	Low Mappability
+chr8	131200318	131220182	Low Mappability
+chr8	131982093	131985570	High Signal Region
+chr8	132436752	132487070	High Signal Region
+chr9	789459	791106	High Signal Region
+chr9	12946523	13482080	High Signal Region
+chr9	12955336	13331873	High Signal Region
+chr9	13530726	13796004	High Signal Region
+chr9	29253999	29255191	High Signal Region
+chr9	32442785	32444696	High Signal Region
+chr9	34598143	34600425	High Signal Region
+chr9	36493381	36497438	High Signal Region
+chr9	57951931	57957135	High Signal Region
+chr9	62519885	62556288	High Signal Region
+chr9	65114686	65134715	High Signal Region
+chr9	70572621	70577186	High Signal Region
+chr9	72536451	72538226	High Signal Region
+chr9	78410103	78411414	High Signal Region
+chr9	82874634	82931083	High Signal Region
+chr9	96247559	96356630	High Signal Region
+chr9	103321112	103322581	High Signal Region
+chr9	103664044	103696058	High Signal Region
+chr9	109899901	109901907	High Signal Region
+chr9	114218446	114220635	High Signal Region
+chr9	119976801	120013667	High Signal Region
+chr10	1205927	1222632	Low Mappability
+chr10	5012034	5022496	High Signal Region
+chr10	5142953	5184119	High Signal Region
+chr10	6548208	6550713	Low Mappability
+chr10	7810672	7827099	High Signal Region
+chr10	8136702	8152214	Low Mappability
+chr10	10369685	10371617	High Signal Region
+chr10	11481473	11486666	High Signal Region
+chr10	11698477	11752675	Low Mappability
+chr10	13257521	13259350	High Signal Region
+chr10	25794602	25845115	High Signal Region
+chr10	26579021	26580859	High Signal Region
+chr10	28243281	28246787	High Signal Region
+chr10	28274692	28304825	High Signal Region
+chr10	28639429	28657064	Low Mappability
+chr10	30557519	30608835	Low Mappability
+chr10	31564236	31592175	Low Mappability
+chr10	33302356	33364183	High Signal Region
+chr10	35267403	35282624	High Signal Region
+chr10	36191752	36211474	High Signal Region
+chr10	36422917	36445175	Low Mappability
+chr10	42002005	42003717	High Signal Region
+chr10	48052895	48068662	High Signal Region
+chr10	49845691	49847353	Low Mappability
+chr10	49959827	49987430	Low Mappability
+chr10	62172485	62202899	Low Mappability
+chr10	68430739	68459988	High Signal Region
+chr10	70419810	70433644	High Signal Region
+chr10	74398971	74423267	High Signal Region
+chr10	75830108	75836177	High Signal Region
+chr10	78876563	78890207	High Signal Region
+chr10	81513326	81539299	High Signal Region
+chr10	87166816	87181004	High Signal Region
+chr10	88456414	88508178	Low Mappability
+chr10	91469370	91474398	High Signal Region
+chr10	91686197	91724237	High Signal Region
+chr10	92640611	92653546	High Signal Region
+chr10	92738861	92740362	High Signal Region
+chr10	93824098	93845901	Low Mappability
+chr10	94485775	94497801	High Signal Region
+chr10	95892423	95894152	High Signal Region
+chr10	96704039	96718979	Low Mappability
+chr10	101349256	101404985	High Signal Region
+chr10	105057305	105095076	Low Mappability
+chr10	106095394	106129050	Low Mappability
+chr10	106290306	106422008	High Signal Region
+chr10	106977186	106979450	Low Mappability
+chr10	107169977	107188070	Low Mappability
+chr11	487393	493390	High Signal Region
+chr11	14078520	14097741	High Signal Region
+chr11	14315225	14323321	High Signal Region
+chr11	15461105	15491795	High Signal Region
+chr11	25803995	25823959	High Signal Region
+chr11	28576516	28593159	High Signal Region
+chr11	31200922	31224416	High Signal Region
+chr11	32501743	32545724	Low Mappability
+chr11	34280277	34286645	High Signal Region
+chr11	35366033	35378151	High Signal Region
+chr11	36798707	36820639	High Signal Region
+chr11	36924039	36957941	High Signal Region
+chr11	38977610	38991501	High Signal Region
+chr11	39193215	39220073	High Signal Region
+chr11	40089010	40104455	Low Mappability
+chr11	41897143	41925804	Low Mappability
+chr11	42139323	42148652	Low Mappability
+chr11	42793402	42802514	Low Mappability
+chr11	44253861	44269936	High Signal Region
+chr11	46323827	46372829	High Signal Region
+chr11	46569888	46576945	High Signal Region
+chr11	46787836	46791944	High Signal Region
+chr11	47057928	47074168	Low Mappability
+chr11	48755121	48771061	Low Mappability
+chr11	52536880	52548160	Low Mappability
+chr11	52874192	52907189	High Signal Region
+chr11	54465650	54533530	High Signal Region
+chr11	55415707	55446299	Low Mappability
+chr11	56189678	56200664	Low Mappability
+chr11	56609579	56611397	High Signal Region
+chr11	64177190	64187764	Low Mappability
+chr11	64794101	64818004	High Signal Region
+chr11	67189661	67215928	High Signal Region
+chr11	68968796	68971407	High Signal Region
+chr11	69474337	69483187	Low Mappability
+chr11	70140543	70158439	Low Mappability
+chr11	71257653	71275054	High Signal Region
+chr11	78279976	78281594	High Signal Region
+chr11	79536758	79538261	High Signal Region
+chr11	81696173	81706802	Low Mappability
+chr11	81770364	81802408	Low Mappability
+chr11	82888896	82914544	High Signal Region
+chr11	83019343	83026169	Low Mappability
+chr11	94674422	94694176	High Signal Region
+chr11	95526762	95543115	High Signal Region
+chr11	96537608	96581134	High Signal Region
+chr11	96734191	96746177	High Signal Region
+chr11	97269309	97304206	High Signal Region
+chr12	5081688	5084667	Low Mappability
+chr12	47356195	47359340	High Signal Region
+chr13	1653757	1676059	High Signal Region
+chr13	7563337	7581864	High Signal Region
+chr13	8625770	8655229	High Signal Region
+chr13	31595093	31596207	High Signal Region
+chr13	47593068	47610394	High Signal Region
+chr13	80652165	80653155	Low Mappability
+chr13	92825800	92827299	High Signal Region
+chr13	96006648	96015681	High Signal Region
+chr13	96844763	96846000	High Signal Region
+chr13	97472759	97474098	High Signal Region
+chr13	106503822	106515289	High Signal Region
+chr13	107289576	107291298	High Signal Region
+chr14	3786806	3833164	High Signal Region
+chr14	15002248	15074892	High Signal Region
+chr14	27976232	27977793	High Signal Region
+chr14	53403225	53404751	High Signal Region
+chr14	68822763	68824565	High Signal Region
+chr14	82209322	82214959	High Signal Region
+chr14	87041813	87055349	Low Mappability
+chr14	87326914	87337338	High Signal Region
+chr14	89119813	89131760	High Signal Region
+chr14	91623476	91670991	High Signal Region
+chr14	96475638	96479809	High Signal Region
+chr14	98201492	98212195	Low Mappability
+chr14	98801788	98803326	High Signal Region
+chr14	100631949	100655232	Low Mappability
+chr14	101407194	101436610	Low Mappability
+chr14	103324772	103348259	High Signal Region
+chr14	105563028	105572890	High Signal Region
+chr14	107198435	107215290	High Signal Region
+chr15	1393056	1429828	High Signal Region
+chr15	1757710	1780488	High Signal Region
+chr15	15006726	15008774	High Signal Region
+chr15	17263145	17276115	Low Mappability
+chr15	19323283	19334975	High Signal Region
+chr15	19473406	19474612	High Signal Region
+chr15	19643907	20120762	High Signal Region
+chr15	21460308	21484440	High Signal Region
+chr15	21546551	21548407	High Signal Region
+chr15	23356565	23375582	High Signal Region
+chr15	28645431	28971880	Low Mappability
+chr15	29344022	29541367	High Signal Region
+chr15	30052299	30068652	Low Mappability
+chr15	34939772	34941352	High Signal Region
+chr15	36890376	36892439	High Signal Region
+chr15	40496387	40514724	High Signal Region
+chr15	42880455	42898779	Low Mappability
+chr15	46664621	46721841	High Signal Region
+chr15	54483781	54499675	High Signal Region
+chr15	55481432	55488795	High Signal Region
+chr15	55740214	55762240	High Signal Region
+chr15	65332386	65343456	High Signal Region
+chr15	66560527	66605102	High Signal Region
+chr15	67025524	67044262	Low Mappability
+chr15	67409936	67437923	Low Mappability
+chr15	68493574	68495357	High Signal Region
+chr15	69703088	69712545	High Signal Region
+chr15	70161644	70209492	High Signal Region
+chr15	70818289	70821993	High Signal Region
+chr15	70847858	70849357	High Signal Region
+chr15	73534780	73536702	High Signal Region
+chr15	74311265	74324510	High Signal Region
+chr15	81882141	81898568	High Signal Region
+chr15	89123644	89158023	High Signal Region
+chr15	89542846	89576539	High Signal Region
+chr15	91368265	91420178	Low Mappability
+chr15	92941125	92947797	High Signal Region
+chr15	93331015	93361529	Low Mappability
+chr15	93580547	93596004	High Signal Region
+chr15	95734985	95746111	High Signal Region
+chr15	96093842	96094884	High Signal Region
+chr15	96167478	96169255	High Signal Region
+chr15	96304103	96331464	Low Mappability
+chr15	101612174	101631890	Low Mappability
+chr15	102831238	102833087	High Signal Region
+chr15	103712424	103724142	High Signal Region
+chr15	106010888	106035088	High Signal Region
+chr15	106934060	106976530	High Signal Region
+chr15	107202677	107216350	High Signal Region
+chr16	2148087	2149654	High Signal Region
+chr16	13008090	13028131	Low Mappability
+chr16	13903884	13919068	High Signal Region
+chr16	20278103	21387267	High Signal Region
+chr16	20347432	20440128	High Signal Region
+chr16	63772610	63774569	High Signal Region
+chr16	75635697	75643990	High Signal Region
+chr17	1930180	1958675	High Signal Region
+chr17	2736650	2746429	High Signal Region
+chr17	4019798	4025616	High Signal Region
+chr17	12140795	12142398	High Signal Region
+chr17	20030905	20032417	High Signal Region
+chr17	22512065	22514728	High Signal Region
+chr17	26354015	26378827	Low Mappability
+chr17	29372543	29377870	High Signal Region
+chr17	36839356	36841920	High Signal Region
+chr17	40463680	40495447	High Signal Region
+chr17	41902325	41916285	Low Mappability
+chr17	47389059	47449451	Low Mappability
+chr17	50668734	50689394	Low Mappability
+chr17	55065465	55164112	Low Mappability
+chr17	60531645	60552296	High Signal Region
+chr17	60743660	60763510	Low Mappability
+chr17	61899976	61932066	High Signal Region
+chr17	72917049	72937834	Low Mappability
+chr17	77098969	77109440	High Signal Region
+chr17	77799511	77813940	High Signal Region
+chr17	78572277	78590828	High Signal Region
+chr17	78673032	78676232	High Signal Region
+chr17	81980290	81995862	High Signal Region
+chr17	83086759	83115830	High Signal Region
+chr17	83399657	83420329	High Signal Region
+chr17	85265595	85295474	Low Mappability
+chr17	87027625	87037799	High Signal Region
+chr17	88483995	88499758	Low Mappability
+chr17	89344273	89366303	High Signal Region
+chr17	93404002	93418960	High Signal Region
+chr18	2640295	2674562	High Signal Region
+chr18	3168068	3186052	Low Mappability
+chr18	4462027	4473764	High Signal Region
+chr18	7076904	7101528	High Signal Region
+chr18	8944129	8979535	High Signal Region
+chr18	9035140	9046137	High Signal Region
+chr18	10982002	11013925	High Signal Region
+chr18	11496146	11513943	High Signal Region
+chr18	12455149	12462075	Low Mappability
+chr18	14736045	14785264	High Signal Region
+chr18	17486988	17506927	High Signal Region
+chr18	19962381	19975092	High Signal Region
+chr18	23162489	23169252	High Signal Region
+chr18	25103147	25111842	Low Mappability
+chr18	25153675	25186786	High Signal Region
+chr18	25558921	25572707	Low Mappability
+chr18	26272342	26282322	Low Mappability
+chr18	28340808	28368463	Low Mappability
+chr18	29596732	29714192	High Signal Region
+chr18	35179265	35181215	High Signal Region
+chr18	36593956	36626897	High Signal Region
+chr18	39662117	39700199	High Signal Region
+chr18	40020319	40037120	Low Mappability
+chr18	40823731	40857778	Low Mappability
+chr18	43141706	43143816	High Signal Region
+chr18	44966072	45002873	High Signal Region
+chr18	46125775	46184984	Low Mappability
+chr18	47236849	47264895	High Signal Region
+chr18	47653009	47678457	High Signal Region
+chr18	49902338	49926266	Low Mappability
+chr18	51032667	51048449	Low Mappability
+chr18	51587572	51604828	High Signal Region
+chr18	51997073	51998603	High Signal Region
+chr18	54301546	54306187	High Signal Region
+chr18	55619559	55637568	High Signal Region
+chr18	58489875	58491318	High Signal Region
+chr18	60876806	60878797	High Signal Region
+chr18	61169536	61182903	Low Mappability
+chr18	62580201	62585725	Low Mappability
+chr18	64326598	64344272	High Signal Region
+chr18	66375670	66393518	High Signal Region
+chr18	68648689	68670232	High Signal Region
+chr18	70422413	70433190	High Signal Region
+chr18	73940720	73942238	High Signal Region
+chr18	76176109	76226558	Low Mappability
+chr18	77983097	77996658	High Signal Region
+chr18	78347209	78360355	Low Mappability
+chr18	82088890	82109715	High Signal Region
+chr18	85161965	85180691	Low Mappability
+chr18	85598730	85624518	High Signal Region
+chr19	12020573	12022199	High Signal Region
+chr19	39625049	39632727	High Signal Region
+chr19	41289535	41291355	High Signal Region
+chr19	59335495	59336920	High Signal Region
+chr19	70643693	70645482	High Signal Region
+chr20	3258720	3386592	Low Mappability
+chr20	9668871	9670918	High Signal Region
+chr20	10652484	10665432	Low Mappability
+chr20	10693509	10714600	Low Mappability
+chr20	11784373	11802858	High Signal Region
+chr20	13788273	13808108	High Signal Region
+chr20	13983062	13991492	High Signal Region
+chr20	15217696	15219621	High Signal Region
+chr20	16328211	16340125	High Signal Region
+chr20	17001497	17082316	High Signal Region
+chr20	19532596	19552301	High Signal Region
+chr20	23092443	23110466	High Signal Region
+chr20	27902553	27910667	Low Mappability
+chr20	28349270	28410769	Low Mappability
+chr20	28924008	28925711	High Signal Region
+chr20	29866416	29868326	High Signal Region
+chr20	32013154	32075973	High Signal Region
+chr20	32041578	32047197	High Signal Region
+chr20	32462518	32503433	High Signal Region
+chr20	35596950	35621071	High Signal Region
+chr20	36168281	36205127	High Signal Region
+chr20	36623682	36638717	High Signal Region
+chr20	40889106	40921359	High Signal Region
+chr20	42914436	42931094	High Signal Region
+chr20	43626874	43636451	High Signal Region
+chr20	46181957	46187195	High Signal Region
+chr20	50584414	50624945	Low Mappability
+chr20	51502517	51542891	High Signal Region
+chr20	51987482	52001738	Low Mappability
+chr20	54800627	54827308	High Signal Region
+chrX	10712662	10715604	High Signal Region
+chrX	16079877	16137885	High Signal Region
+chrX	16087698	16136565	High Signal Region
+chrX	24130736	24132069	High Signal Region
+chrX	26277978	26366906	High Signal Region
+chrX	39553673	39590764	High Signal Region
+chrX	40295085	40310323	High Signal Region
+chrX	46653040	46658544	High Signal Region
+chrX	56892481	56898244	High Signal Region
+chrX	57033115	57052814	High Signal Region
+chrX	58129426	58196755	High Signal Region
+chrX	67672491	67704038	High Signal Region
+chrX	81632977	81655952	High Signal Region
+chrX	89184152	89196957	High Signal Region
+chrX	95838434	95862000	High Signal Region
+chrX	99055130	99080148	High Signal Region
+chrX	101634501	101636285	High Signal Region
+chrX	105045218	105061408	High Signal Region
+chrX	106495736	106507796	High Signal Region
+chrX	113037528	113055153	High Signal Region
+chrX	126406783	126418774	High Signal Region
+chrX	143089862	143102879	High Signal Region
+chrX	149588032	149609968	High Signal Region
+chrX	149927685	149952583	High Signal Region
+chrX	151244122	151299087	High Signal Region
+chrX	155702394	155732958	High Signal Region
+chrY	146936	213524	High Signal Region
+chrY	630895	731602	High Signal Region

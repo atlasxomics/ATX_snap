@@ -1074,6 +1074,7 @@ def motif_peaks_task(
         "mm10": 3.0e9,
         "mm39": 2.7e9,
         "rnor6": 2.9e9,
+        "rn8": 2.8e9,
     }
     genome_name = genome.value
     if genome_name not in genome_sizes:
